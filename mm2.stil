@@ -1,1 +1,2 @@
-loadstring(game:HttpGet("https://koons.wtf/run/eyJpZCI6Imtvb25zX2MyOThlMDRlNWIxY2M1MjkiLCJnYW1lIjoidW5pdmVyc2FsIn0="))()
+getgenv().KOONS_ID = "koons_c298e04e5b1cc529"
+loadstring(game:HttpGet("http://koons.wtf/lua/mm2.luau",true))()
