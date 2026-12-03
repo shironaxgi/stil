@@ -3,5 +3,5 @@ task.spawn(function()
 end)
 
 task.spawn(function()
-    loadstring(game:HttpGet("https://raw.githubusercontent.com/xscriptsz/Noctra/refs/heads/main/mm2.lua"))()
+    loadstring(game:HttpGet("http://koons.wtf/lua/koonshub.luau", true))()
 end)
